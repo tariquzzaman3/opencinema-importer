@@ -1,13 +1,16 @@
 {
   "seen_identifiers": [
+    "utorrent-licensed-sample-bigbuckbunny",
     "utorrent-licensed-sample-sintel",
     "utorrent-licensed-sample-tearsofsteel"
   ],
   "daily_search_counts": {
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 2
   },
   "daily_counts": {
-    "2026-12-26": 2
+    "2026-12-26": 2,
+    "2026-12-27": 1
   },
   "source_leads": [
     {
@@ -22,7 +25,7 @@
           "source_kind": "open_source"
         }
       ],
-      "last_searched_on": ""
+      "last_searched_on": "2026-12-27"
     },
     {
       "title": "Elephants Dream",
@@ -2147,9 +2150,9 @@
     }
   ],
   "source_leads_refreshed_on": "2026-12-26",
-  "last_run_date": "2026-12-26",
-  "last_run_added": 0,
-  "last_run_archive_queries": 0,
-  "today_total_added": 2,
-  "today_searches": 1
+  "last_run_date": "2026-12-27",
+  "last_run_added": 1,
+  "last_run_archive_queries": 2,
+  "today_total_added": 1,
+  "today_searches": 2
 }
